@@ -1,0 +1,135 @@
+html,
+body,
+#root,
+.app {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+body.dark-theme {
+  background: #050507;
+}
+body.light-theme {
+  background: #f5f6f8;
+}
+.app {
+  min-height: 100vh;
+  width: 100%;
+}
+
+.app.dark-theme {
+  background: #050507;
+  color: #f3e9ff;
+}
+
+.app.light-theme {
+  background: #f5f6f8;
+  color: #1b1b1f;
+}
+
+.app.dark-theme .nav-bar {
+  background: #07070d;
+  border-bottom: 1px solid #1b1230;
+}
+
+.app.light-theme .nav-bar {
+  background: #fff;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.app.dark-theme .nav-btn,
+.app.dark-theme .theme-btn {
+  background: linear-gradient(90deg, #7c3aed 0%, #a855f7 100%);
+  color: #0b0b12;
+}
+
+.app.light-theme .nav-btn,
+.app.light-theme .theme-btn {
+  background: linear-gradient(90deg, #a855f7 0%, #7c3aed 100%);
+  color: white;
+}
+
+.app.light-theme form {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 12px 32px rgba(168, 85, 247, 0.1);
+}
+
+.app.light-theme h2 {
+  color: #7c3aed;
+}
+
+.app.light-theme label {
+  color: #6b21a8;
+}
+
+.app.light-theme input[type="text"],
+.app.light-theme input[type="number"],
+.app.light-theme input[type="email"] {
+  background: #f9fafb;
+  color: #1b1b1f;
+  border: 1px solid #e5e7eb;
+}
+
+.app.light-theme input[type="text"]::placeholder,
+.app.light-theme input[type="number"]::placeholder,
+.app.light-theme input[type="email"]::placeholder {
+  color: #9ca3af;
+}
+
+.app.light-theme input[type="text"]:focus,
+.app.light-theme input[type="number"]:focus,
+.app.light-theme input[type="email"]:focus {
+  border-color: #7c3aed;
+  box-shadow: 0 0 0 2px rgba(124, 58, 237, 0.25);
+}
+
+.app.light-theme .user-table {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+}
+
+.app.light-theme .user-table thead {
+  background: #f3f4f6;
+}
+
+.app.light-theme .user-table th,
+.app.light-theme .user-table td {
+  border-bottom: 1px solid #e5e7eb;
+  color: #1b1b1f;
+}
+
+.app.light-theme .user-table th {
+  color: #7c3aed;
+}
+
+.app.light-theme .user-table tbody tr:nth-child(even) {
+  background: #f9fafb;
+}
+
+.app.light-theme .user-table tbody tr:hover {
+  background: #f3f4f6;
+}
+
+.app.light-theme .landing,
+.app.light-theme .login {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+}
+
+.app.light-theme .landing h1 {
+  color: #7c3aed;
+}
+.app.light-theme .landing p {
+  color: #6b21a8;
+}
+
+.app.dark-theme .landing {
+  background: #0b0b12;
+  color: #f3e9ff;
+}
+
+.app.light-theme .landing {
+  background: #fff;
+  color: #1b1b1f;
+}

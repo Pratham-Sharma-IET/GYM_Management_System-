@@ -1,0 +1,34 @@
+[
+  {
+    "name": "Bob Smith",
+    "email": "bob.smith@example.com",
+    "contact": "+1-555-0102",
+    "password": "",
+    "amount": 0,
+    "admin": true
+  },
+  {
+    "name": "Carol Davis",
+    "email": "carol.davis@example.com",
+    "contact": "+1-555-0103",
+    "password": "",
+    "amount": 0,
+    "admin": false
+  },
+  {
+    "name": "David Wilson",
+    "email": "david.wilson@example.com",
+    "contact": "+1-555-0104",
+    "password": "",
+    "amount": 0,
+    "admin": false
+  },
+  {
+    "name": "Emma Martinez",
+    "email": "emma.martinez@example.com",
+    "contact": "+1-555-0105",
+    "password": "",
+    "amount": 0,
+    "admin": false
+  }
+]

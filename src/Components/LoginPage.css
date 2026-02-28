@@ -1,0 +1,122 @@
+.login-page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: linear-gradient(135deg, black 0%, black 100%);
+}
+
+.login {
+  width: 100%;
+  max-width: 420px;
+  background: black;
+  border: 1px solid #1b1230;
+  border-radius: 14px;
+  padding: 32px 28px;
+  box-shadow: 0 12px 32px rgba(140, 85, 255, 0.18);
+  text-align: center;
+}
+.theme-btn {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  z-index: 100;
+  background: transparent;
+  color: #a855f7;
+  border: 2px solid #a855f7;
+  border-radius: 999px;
+  padding: 10px 22px;
+  font-size: 15px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    color 0.2s,
+    box-shadow 0.2s;
+}
+
+.theme-btn:hover {
+  background: #a855f7;
+  color: black;
+  box-shadow: 0 6px 16px rgba(168, 85, 247, 0.25);
+}
+
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  border: 1px solid #2a1b4f;
+  background: #07070d;
+  color: #f3e9ff;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 16px;
+  margin-bottom: 16px;
+  outline: none;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+
+input[type="email"]:focus,
+input[type="password"]:focus {
+  border-color: #a855f7;
+  box-shadow: 0 0 0 2px rgba(168, 85, 247, 0.25);
+}
+
+input[type="email"]::placeholder,
+input[type="password"]::placeholder {
+  color: #7d6aa7;
+}
+
+button[type="submit"] {
+  background: linear-gradient(90deg, #7c3aed 0%, #a855f7 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 24px;
+  font-weight: 700;
+  font-size: 16px;
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    color 0.2s;
+}
+
+button[type="submit"]:hover {
+  background: linear-gradient(90deg, #a855f7 0%, #7c3aed 100%);
+  color: #0b0b12;
+}
+
+/* For dark theme */
+.app.dark-theme input[type="password"] {
+  background: #07070d;
+  color: #f3e9ff;
+  border: 1px solid #2a1b4f;
+}
+
+.app.dark-theme input[type="password"]:focus {
+  border-color: #a855f7;
+  box-shadow: 0 0 0 2px rgba(168, 85, 247, 0.25);
+}
+
+.app.dark-theme input[type="password"]::placeholder {
+  color: #7d6aa7;
+}
+
+/* For light theme */
+.app.light-theme input[type="password"] {
+  background: #f9fafb;
+  color: #1b1b1f;
+  border: 1px solid #e5e7eb;
+}
+
+.app.light-theme input[type="password"]:focus {
+  border-color: #7c3aed;
+  box-shadow: 0 0 0 2px rgba(124, 58, 237, 0.25);
+}
+
+.app.light-theme input[type="password"]::placeholder {
+  color: #9ca3af;
+}
